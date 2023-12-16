@@ -12,12 +12,8 @@ Per stack,
 * Base Health: +15
 * Jump Power Multiplier Subtractive +0.05 
 * Move Speed Reduction Multiplier Add: -0.05
-* Reduced Acceleration
 * Mass: +25% mass per stack
 * Snack: +1m increased attack radius
-
-## Credits
-* Acceleration code taken from SS2U's Relic of Mass
 
 
 
